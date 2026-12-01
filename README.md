@@ -1,3 +1,9 @@
+## 子项目包（给 Housing 仓库用）
+
+本分支 `jimmy/housing-subproject` 把可合并的内容放在 [`shanghai-home-search/`](shanghai-home-search/)。标准和权重见该目录的 `criteria.md`，并入步骤见 `MERGE.md`。在该目录运行 `python3 score.py` 可按建议权重排序。
+
+---
+
 # 上海购房搜索（Shanghai Home Search）
 
 Jianan 的上海买房长期任务仓库，由 Jimmy 维护。

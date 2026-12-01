@@ -1,0 +1,76 @@
+# 建议权重，合计 100。状态：待你们两人确认。
+# 填好 her_weight / his_weight 后，可用 python3 score.py --who her 或 --who him 重新排名。
+# 本文件只描述权重和尺标；硬筛细则见 criteria.md。
+
+scale: 5
+renormalize_missing: true
+min_factors_for_solid_rank: 3
+year_hard_min: 2008
+
+exclude_areas:
+  - 顾村
+  - 康桥
+  - 周浦
+  - 祝桥
+  - 浦江
+  - 外高桥
+
+pending_areas:
+  - 杨行
+  - 张江
+  - 三林
+
+factors:
+  - id: location
+    name: 地段与位置
+    weight: 22
+    her_weight:
+    his_weight:
+
+  - id: environment
+    name: 居住环境
+    weight: 16
+    her_weight:
+    his_weight:
+
+  - id: value
+    name: 价格性价比
+    weight: 14
+    her_weight:
+    his_weight:
+
+  - id: quality
+    name: 房屋与小区品质
+    weight: 12
+    her_weight:
+    his_weight:
+
+  - id: transit
+    name: 交通与通勤
+    weight: 10
+    her_weight:
+    his_weight:
+
+  - id: layout
+    name: 户型与得房率
+    weight: 10
+    her_weight:
+    his_weight:
+
+  - id: amenities
+    name: 周边配套
+    weight: 8
+    her_weight:
+    his_weight:
+
+  - id: school
+    name: 学区
+    weight: 4
+    her_weight:
+    his_weight:
+
+  - id: management
+    name: 物业与车位
+    weight: 4
+    her_weight:
+    his_weight:
